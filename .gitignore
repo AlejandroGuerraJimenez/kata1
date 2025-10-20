@@ -1,7 +1,7 @@
 ### IntelliJ IDEA ###
 out/
-!**/src/main/**/out/
-!**/src/test/**/out/
+.jar
+.class
 
 ### Eclipse ###
 .apt_generated
